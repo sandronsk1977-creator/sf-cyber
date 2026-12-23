@@ -30,7 +30,7 @@ const PARTNERS = [
 ];
 
 const SPONSOR_WHATSAPP =
-  "https://api.whatsapp.com/send/?phone=5562999693469&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20da%20p%C3%A1gina%20e%20gostaria%20de%20saber%20mais%20sobre%20patroc%C3%ADnio%20e%20parcerias%20com%20a%20SF%20Cyber.";
+  "https://api.whatsapp.com/send/?phone=5562998708430&text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20da%20p%C3%A1gina%20e%20gostaria%20de%20saber%20mais%20sobre%20patroc%C3%ADnio%20e%20parcerias%20com%20a%20SF%20Cyber.";
 
 export function SponsorSection() {
   return (
