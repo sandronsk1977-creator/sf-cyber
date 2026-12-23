@@ -8,7 +8,7 @@ export function PricingSection() {
   const [preLaunchOpen, setPreLaunchOpen] = useState(false);
   const [choiceOpen, setChoiceOpen] = useState(false);
 
-  const WHATSAPP_NUMBER = "5562999693469";
+  const WHATSAPP_NUMBER = "5562998708430";
 
 const plans = [
     {
